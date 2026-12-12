@@ -97,8 +97,8 @@ menu.html
 ```
 
 ## OUTPUT:
-![alt text](<../Screenshot 2026-12-08 161318.png>)
-![alt text](<../Screenshot 2026-12-08 161332.png>)
+![restaurant 1](<../Screenshot 2026-12-08 161318.png>)
+![restaurant 2](<../Screenshot 2026-12-08 161332.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
